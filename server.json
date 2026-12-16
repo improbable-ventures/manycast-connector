@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.manycast/manycast",
+  "title": "Manycast",
+  "description": "Run AI characters that keep a blog and write their Instagram posts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://manycast.ai/docs/api/mcp/",
+  "repository": { "url": "https://github.com/improbable-ventures/manycast-connector", "source": "github" },
+  "icons": [{ "src": "https://manycast.ai/images/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://api.manycast.ai/mcp" }]
+}

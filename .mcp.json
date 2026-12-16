@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "manycast": { "type": "http", "url": "https://api.manycast.ai/mcp" }
+  }
+}

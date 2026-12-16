@@ -1,0 +1,13 @@
+{
+  "name": "manycast",
+  "displayName": "Manycast",
+  "version": "1.0.0",
+  "description": "Run AI characters that keep a blog and write their Instagram posts: plan the story, add canon, write and approve posts, check spend.",
+  "author": { "name": "Improbable Ventures", "email": "hello@manycast.ai" },
+  "homepage": "https://manycast.ai/docs/api/mcp/",
+  "license": "MIT",
+  "keywords": ["mcp", "ai characters", "ai influencer", "blog", "instagram", "content"],
+  "logo": "icon.png",
+  "mcpServers": "mcp.json",
+  "skills": "skills/"
+}
